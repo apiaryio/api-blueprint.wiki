@@ -5,13 +5,14 @@ Elementary features for newcomers.
 2. Multiple response and request
 3. Parameters discussion
 	1. URI parameters
-	2. Body payload fields*
+	2. Body payload fields
 4. Comments
+5. Resource Object and its referencing
 
 ## II. Intermediate features (Format: 1B)
 Day-to-day bread and butter for most users.
 
-1. Cross-referencing 
+1. Cross-referencing
 2. Modularity
 	1. Data Dictionary
 	2. Multiple Blueprint Sources
@@ -30,5 +31,4 @@ Specific & advanced features fro proficient users.
 5. Callbacks (TBD)
 6. Auth scopes (TBD)
 
-'*' – Features where we yet have to come with an appropriate semantics.  
 (TBD) – To be decided.
