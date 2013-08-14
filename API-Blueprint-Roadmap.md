@@ -1,3 +1,10 @@
+---
+
+**NOTE**: This document is **deprecated**. Please refer to [API Blueprint Milestones](https://github.com/apiaryio/api-blueprint/issues/milestones).
+
+---
+
+
 ## I. Basic features (Format: 1A)
 Elementary features for newcomers.
 
