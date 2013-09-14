@@ -51,7 +51,7 @@ Alternatively, you can use the parser [command line tool](https://github.com/api
     {
       "_version": "1.0",
       "metadata": {},
-      "name": "My API",
+      "name": "",
       "description": "",
      
      ...
