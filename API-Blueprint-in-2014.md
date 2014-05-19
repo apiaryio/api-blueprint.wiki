@@ -136,6 +136,12 @@
 
         - _Status:_ Planned
 
+- **13. URI Templates**
+
+    Facilitate the use of URI Templates. 
+
+    - _Status:_ In Progress [Issue #78][]
+
 [Issue #8]: https://github.com/apiaryio/api-blueprint/issues/8
 [Issue #20]: https://github.com/apiaryio/api-blueprint/issues/20
 [Issue #21]: https://github.com/apiaryio/api-blueprint/issues/21
@@ -144,5 +150,6 @@
 [Issue #40]: https://github.com/apiaryio/api-blueprint/issues/40#issuecomment-39554781
 [Issue #47]: https://github.com/apiaryio/api-blueprint/issues/47
 [Issue #58]: https://github.com/apiaryio/api-blueprint/issues/58#issuecomment-34958639
+[Issue #78]: https://github.com/apiaryio/api-blueprint/issues/78
 [Issue #79]: https://github.com/apiaryio/api-blueprint/issues/79
 [Issue #88]: https://github.com/apiaryio/api-blueprint/issues/88
