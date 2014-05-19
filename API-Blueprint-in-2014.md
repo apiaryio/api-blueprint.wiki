@@ -100,7 +100,7 @@
 
     Facilitate versioning handling.
 
-    - _Status:_ Evaluating (URI-space vs. HTTP Headers vs. Conent-negotiation)
+    - _Status:_ Evaluating (URI-space vs. HTTP Headers vs. Content-negotiation)
 
 - **11. Explicit Content-negotitation Support**
 
