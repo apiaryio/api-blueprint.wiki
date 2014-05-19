@@ -74,9 +74,9 @@
 
 - **6. API Blueprint Authoring** (A)
 
-    Formal blueprint verification using an automated authoring tool.
+    Formal API consistency verification using an automated contract checking tool.
 
-    - _Status:_ Planned – Apiary plans to build an open sourced imperative authoring tool example.
+    - _Status:_ Planned – Apiary is building an open sourced imperative contract checking tool.
 
 - **7. Arbitrary Metadata**
 
