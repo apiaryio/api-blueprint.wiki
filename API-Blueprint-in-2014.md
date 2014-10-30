@@ -95,9 +95,9 @@
 
 - **10. Explicit Versioning Support**
 
-    Facilitate versioning handling.
+    Facilitate versioning handling. URI-space vs. HTTP Headers vs. Content-negotiation
 
-    - _Status:_ **Not Planned** (URI-space vs. HTTP Headers vs. Content-negotiation)
+    - _Status:_ **Not Planned** 
 
 - **11. Explicit Content-negotitation Support**
 
