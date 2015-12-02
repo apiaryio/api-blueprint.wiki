@@ -10,6 +10,8 @@ The issue is a number one priority.
 ### Next
 The issue is a second highest priority.
 
+---
+
 ## Scope
 Scope of the issue. What area of the API Blueprint ecosystem is the issue about? Language itself or some of the tools?
 
@@ -37,8 +39,39 @@ The issue isn't strictly related to the API Blueprint format itself but to the s
 ### Other
 The scope of this issue is neither of the previous scopes.
 
+---
+
 ## Status
 Status of the issue. Is it being worked on or is it waiting? If in progress where in the process the issue currently is.
+
+### Awaiting Input
+The issue awaits input from its author - original poster.
+
+### Awaiting Validation
+The issue awaits for input and validation of the maintainer of API Blueprint.
+
+### Confirmed
+The issue has been confirmed and awaits further actions depending on the type and the scope of the issue.
+
+### Idea
+The issue is in the idea state.
+
+### RFC
+The issue has an RFC proposed. See the [API Blueprint RFC](https://github.com/apiaryio/api-blueprint-rfcs).
+
+### Spec Implementation
+The issue is in the state of specification implementation. For example when a API Blueprint specification is being worked on for a new language feature (with RFC in place).
+
+### Parser Implementation
+The issue is being implemented in the API Blueprint parser stack.
+
+### Tooling Implementation
+The issue is being implemented in a API Blueprint tooling.
+
+### Cancelled
+Works on the issue has been cancelled.
+
+---
 
 ## Type
 The type of the issue.
