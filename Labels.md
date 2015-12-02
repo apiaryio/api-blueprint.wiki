@@ -22,7 +22,7 @@ _"The issue is a bug with the API Blueprint format currently being fixed in the 
 
 Below you can find the description of labels in use.
 
-## Priority
+## 1. Priority
 What is the most important issues at the moment.
 
 ### ★
@@ -31,7 +31,7 @@ The issue is a number one priority.
 ### Next
 The issue is a second highest priority.
 
-## Scope
+## 2. Scope
 Scope of the issue. What area of the API Blueprint ecosystem is the issue about? Language itself or some of the tools?
 
 ### Language
@@ -58,7 +58,7 @@ The issue isn't strictly related to the API Blueprint format itself but to the s
 ### Other
 The scope of this issue is neither of the previous scopes.
 
-## Status
+## 3. Status
 Status of the issue. Is it being worked on or is it waiting? If in progress where in the process the issue currently is.
 
 ### Awaiting Input
@@ -88,7 +88,7 @@ The issue is being implemented in a API Blueprint tooling.
 ### Cancelled
 Works on the issue has been cancelled.
 
-## Type
+## 4. Type
 The type of the issue.
 
 ### Question
