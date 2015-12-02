@@ -1,6 +1,27 @@
 # API Blueprint Issue Labels
 This article describes the [labels](https://github.com/apiaryio/api-blueprint/labels) as used in the [API Blueprint GitHub Issues](https://github.com/apiaryio/api-blueprint/issues).
 
+API Blueprint issues labels are divided into following categories:
+
+1. Priority
+1. Scope
+1. Status
+1. Type
+
+Any issue MAY have up to ONE label from a given category associated.
+
+The labels should be read as follows:
+
+![](images/labels-example-1.png)
+
+_"The issue is a bug within the Apiary.io tooling currently being fixed in this tooling"_
+
+![](images/labels-example-2.png)
+
+_"The issue is a bug with the API Blueprint format currently being fixed in the parser stack"_
+
+Below you can find the description of labels in use.
+
 ## Priority
 What is the most important issues at the moment.
 
