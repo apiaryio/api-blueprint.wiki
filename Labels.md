@@ -1,5 +1,5 @@
 # API Blueprint Issue Labels
-This article describes the labels as used in the [API Blueprint GitHub Issues](https://github.com/apiaryio/api-blueprint/issues)
+This article describes the [labels](https://github.com/apiaryio/api-blueprint/labels) as used in the [API Blueprint GitHub Issues](https://github.com/apiaryio/api-blueprint/issues).
 
 ## Priority
 What is the most important issues at the moment. 
