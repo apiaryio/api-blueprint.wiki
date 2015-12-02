@@ -1,8 +1,6 @@
 # API Blueprint Issue Labels
 This article describes the [labels](https://github.com/apiaryio/api-blueprint/labels) as used in the [API Blueprint GitHub Issues](https://github.com/apiaryio/api-blueprint/issues).
 
----
-
 ## Priority
 What is the most important issues at the moment.
 
@@ -11,8 +9,6 @@ The issue is a number one priority.
 
 ### Next
 The issue is a second highest priority.
-
----
 
 ## Scope
 Scope of the issue. What area of the API Blueprint ecosystem is the issue about? Language itself or some of the tools?
@@ -40,8 +36,6 @@ The issue isn't strictly related to the API Blueprint format itself but to the s
 
 ### Other
 The scope of this issue is neither of the previous scopes.
-
----
 
 ## Status
 Status of the issue. Is it being worked on or is it waiting? If in progress where in the process the issue currently is.
@@ -73,8 +67,6 @@ The issue is being implemented in a API Blueprint tooling.
 ### Cancelled
 Works on the issue has been cancelled.
 
----
-
 ## Type
 The type of the issue.
 
@@ -89,5 +81,3 @@ The issue is an improvement to existing feature.
 
 ### Bug
 The issue is a bug in existing feature.
-
----
