@@ -1,5 +1,1 @@
-lorem ipsum
-
-- x
-- two
-- three
+Lorem Ipsum
