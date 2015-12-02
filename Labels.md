@@ -1,6 +1,8 @@
 # API Blueprint Issue Labels
 This article describes the [labels](https://github.com/apiaryio/api-blueprint/labels) as used in the [API Blueprint GitHub Issues](https://github.com/apiaryio/api-blueprint/issues).
 
+---
+
 ## Priority
 What is the most important issues at the moment.
 
@@ -75,3 +77,17 @@ Works on the issue has been cancelled.
 
 ## Type
 The type of the issue.
+
+### Question
+The issue is a question.
+
+### Feature
+The issue is a new feature.
+
+### Improvement
+The issue is an improvement to existing feature.
+
+### Bug
+The issue is a bug in existing feature.
+
+---
