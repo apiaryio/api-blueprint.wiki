@@ -14,11 +14,11 @@ The labels should be read as follows:
 
 ![](images/labels-example-1.png)
 
-_"The issue is a bug within the Apiary.io tooling currently being fixed in this tooling"_
+_"The issue is a bug within the Apiary.io tooling currently being fixed in this tooling."_
 
 ![](images/labels-example-2.png)
 
-_"The issue is a bug with the API Blueprint format currently being fixed in the parser stack"_
+_"The issue is a new feature of the API Blueprint format currently being in the RFC process. This issue is the next most important issue."_
 
 Below you can find the description of labels in use.
 
