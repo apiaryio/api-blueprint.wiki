@@ -3,25 +3,28 @@
 ## [Features][]
 
 ### Core
-- [MSON Parameters and Headers][286]
-- Authentication
-- Response based on param values
-- Scenarios
-- External Assets
-- Multiple files
-- Abstract protocol layer
-- State machine description
-- Relations & Affordances
-- Full Markdown
+1. [MSON Parameters and Headers][286]
+1. [Authentication][11]
+1. [Response based on parameter values][58]
+1. [Scenarios & Testing][21]
+1. External Assets
+1. Multiple files
+1. Abstract protocol layer
+1. State machine description
+1. Relations & Affordances
+1. Full Markdown
 
 ### Utility
-- Hypermedia type
-- Multiple & reusable HOST
-- Multipart
-- WebSocket
+1. Hypermedia type
+1. Multiple & reusable HOST
+1. Multipart
+1. WebSocket
 
+[11]: https://github.com/apiaryio/api-blueprint/issues/11
+[21]: https://github.com/apiaryio/api-blueprint/issues/21
+[58]: https://github.com/apiaryio/api-blueprint/issues/58
 [286]: https://github.com/apiaryio/api-blueprint/issues/286
-
+[Features]: https://github.com/apiaryio/api-blueprint/issues?q=is%3Aopen+label%3A%22scope+%281%29%3A+Language%22+label%3A%22type+%282%29%3A+Feature%22
 
 
 ## GitHub Issues
@@ -39,6 +42,3 @@ Use the following links to access :
 - **Being implemented**: [Specification being implemented in the parser stack](https://github.com/apiaryio/api-blueprint/labels/status%20%284%29%3A%20Parser%20Implementation)
 
 ---
-
-
-[Features]: (https://github.com/apiaryio/api-blueprint/issues?q=is%3Aopen+label%3A%22scope+%281%29%3A+Language%22+label%3A%22type+%282%29%3A+Feature%22)
