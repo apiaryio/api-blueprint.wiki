@@ -3,7 +3,7 @@
 ## [Features][]
 
 ### Core
-- MSON Parameters and Headers (#286)
+- [MSON Parameters and Headers][286]
 - Authentication
 - Response based on param values
 - Scenarios
@@ -19,6 +19,9 @@
 - Multiple & reusable HOST
 - Multipart
 - WebSocket
+
+[286]: https://github.com/apiaryio/api-blueprint/issues/286
+
 
 
 ## GitHub Issues
