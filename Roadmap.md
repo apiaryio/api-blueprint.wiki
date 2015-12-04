@@ -1,5 +1,26 @@
 # Language Roadmap
 
+## [Features][]
+
+### Core
+- MSON Parameters and Headers (#286)
+- Authentication
+- Response based on param values
+- Scenarios
+- External Assets
+- Multiple files
+- Abstract protocol layer
+- State machine description
+- Relations & Affordances
+- Full Markdown
+
+### Utility
+- Hypermedia type
+- Multiple & reusable HOST
+- Multipart
+- WebSocket
+
+
 ## GitHub Issues
 
 Use the following links to access :
@@ -13,3 +34,8 @@ Use the following links to access :
 - **Specification**: [RFC proposals being implemented into the specification](https://github.com/apiaryio/api-blueprint/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3A%22scope+(1)%3A+Language%22+label%3A%22status+(3)%3A+Spec+Implementation%22+)
 
 - **Being implemented**: [Specification being implemented in the parser stack](https://github.com/apiaryio/api-blueprint/labels/status%20%284%29%3A%20Parser%20Implementation)
+
+---
+
+
+[Features]: (https://github.com/apiaryio/api-blueprint/issues?q=is%3Aopen+label%3A%22scope+%281%29%3A+Language%22+label%3A%22type+%282%29%3A+Feature%22)
