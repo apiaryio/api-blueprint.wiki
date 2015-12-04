@@ -7,20 +7,16 @@
 1. [Authentication][11]
 1. [Response based on parameter values][58]
 1. [Scenarios & Testing][21]
-1. External Assets
-1. Multiple files
+1. [External Assets][20]
+1. [Multiple files – Modularity][8]
 1. Abstract protocol layer
 1. State machine description
 1. Relations & Affordances
-1. Full Markdown
 
-### Utility
-1. Hypermedia type
-1. Multiple & reusable HOST
-1. Multipart
-1. WebSocket
 
+[8]: https://github.com/apiaryio/api-blueprint/issues/8
 [11]: https://github.com/apiaryio/api-blueprint/issues/11
+[20]: https://github.com/apiaryio/api-blueprint/issues/20
 [21]: https://github.com/apiaryio/api-blueprint/issues/21
 [58]: https://github.com/apiaryio/api-blueprint/issues/58
 [286]: https://github.com/apiaryio/api-blueprint/issues/286
