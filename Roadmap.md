@@ -1,18 +1,21 @@
 # Language Roadmap
+This article represents conceptual future plans for the API Blueprint language.
 
 ## Features
+Prioritized list of core features to be developed:
 
-### Core
-1. [MSON Parameters and Headers][286]
-1. [Authentication][11]
 1. [Response based on parameter values][58]
+1. Relations & Affordances
+1. [Authentication][11]
+1. [MSON Parameters and Headers][286]
+1. [Multiple files – modularity][8]
 1. [Scenarios & Testing][21]
 1. [External Assets][20]
-1. [Multiple files – modularity][8]
 1. Abstract protocol layer
 1. State machine description
-1. Relations & Affordances
 
+This list includes only the most conceptual – core – features of API Blueprint.
+Too see the complete list check the GitHub [issues][features].
 
 [8]: https://github.com/apiaryio/api-blueprint/issues/8
 [11]: https://github.com/apiaryio/api-blueprint/issues/11
@@ -20,7 +23,6 @@
 [21]: https://github.com/apiaryio/api-blueprint/issues/21
 [58]: https://github.com/apiaryio/api-blueprint/issues/58
 [286]: https://github.com/apiaryio/api-blueprint/issues/286
-
 
 ## Search
 Use the following links to quickly access:
