@@ -1,1 +1,1 @@
-Welcome to the api-blueprint wiki!
+# Welcome to the API Blueprint Wiki

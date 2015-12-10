@@ -1,4 +1,4 @@
-# Language Roadmap
+# Roadmap
 This article represents conceptual future plans for the API Blueprint language.
 
 ## Objective
