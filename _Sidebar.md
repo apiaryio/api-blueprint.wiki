@@ -5,3 +5,9 @@
 - [**Roadmap**](Roadmap.md)
 - [**Developers**](Developers.md)
 - [**Issues Labels**](Labels.md)
+
+# Get in Touch
+- [apiblueprint.org](https://apiblueprint.org)
+- [@apiblueprint](https://twitter.com/apiblueprint)
+- [Slack](http://apiblueprint-slack.herokuapp.com/)
+- [Stack Overflow](http://stackoverflow.com/questions/tagged/apiblueprint)
