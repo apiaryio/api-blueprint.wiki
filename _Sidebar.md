@@ -1,9 +1,9 @@
 ![logo](https://raw.github.com/apiaryio/api-blueprint/master/assets/logo_apiblueprint.png)
 
 # API Blueprint
-- [**Roadmap**](Roadmap.md)
-- [**Developers**](Developers.md)
-- [**Issues Labels**](Labels.md)
+- [**Roadmap**](https://github.com/apiaryio/api-blueprint/wiki/Roadmap)
+- [**Issues Labels**](https://github.com/apiaryio/api-blueprint/wiki/Labels)
+- [**Developers**](https://github.com/apiaryio/api-blueprint/wiki/Developers)
 
 # Get in Touch
 - [apiblueprint.org](https://apiblueprint.org)
