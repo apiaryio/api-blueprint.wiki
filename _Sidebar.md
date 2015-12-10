@@ -2,7 +2,7 @@
 
 # API Blueprint
 - [**Roadmap**](https://github.com/apiaryio/api-blueprint/wiki/Roadmap)
-- [**Issues Labels**](https://github.com/apiaryio/api-blueprint/wiki/Labels)
+- [**Issue Labels**](https://github.com/apiaryio/api-blueprint/wiki/Labels)
 - [**Developers**](https://github.com/apiaryio/api-blueprint/wiki/Developers)
 
 # Get in Touch
