@@ -17,3 +17,9 @@ Explanation of the labels used on API Blueprint repository's GitHub issues.
 Here you can learn how to recognize scope, priority and state of various issues.
 
 [labels]: Labels.md
+
+## [Developers][developers]
+Get started developing tools for API Blueprint and how to integrate with
+API Blueprint.
+
+[developers]: Developers.md
