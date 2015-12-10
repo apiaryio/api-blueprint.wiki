@@ -1,18 +1,35 @@
 # Language Roadmap
 This article represents conceptual future plans for the API Blueprint language.
 
+## Objective
+The goal is for API Blueprint to be high level API description language.
+Simple and accessible. Focused primarily on the semantics of API's application
+domain, data modeling and relations. Offering high reusability through the
+[MSON][] syntax and modularity.
+
+API Blueprint must avoid forcing user to to a particular design principle
+(architectural style). It should – however – radically simplify the design of
+Hypermedia (REST) and HTTP-based APIs.
+
+The API Blueprint should be protocol, architectural style and media type
+agnostic. API Blueprint files should not - by default – contain message
+payloads and other API description assets (JSON, XML, JSON Schema blobs).
+
+[MSON]: https://github.com/apiaryio/mson
+
 ## Features
 Prioritized list of core features to be developed:
 
 1. [Response based on parameter values][58]
-1. Relations & Affordances
+1. [Affording Actions][288]
 1. [Authentication][11]
 1. [MSON Parameters and Headers][286]
 1. [Multiple files – modularity][8]
-1. [Scenarios & Testing][21]
 1. [External Assets][20]
-1. Abstract protocol layer
-1. State machine description
+1. [State machine description][290]
+1. [Hypermedia media types][291]
+1. [Abstract protocol layer][289]
+1. [Scenarios & Testing][21]
 
 This list includes only the most conceptual – core – features of API Blueprint.
 Too see the complete list check the GitHub [issues][features].
@@ -23,6 +40,10 @@ Too see the complete list check the GitHub [issues][features].
 [21]: https://github.com/apiaryio/api-blueprint/issues/21
 [58]: https://github.com/apiaryio/api-blueprint/issues/58
 [286]: https://github.com/apiaryio/api-blueprint/issues/286
+[288]: https://github.com/apiaryio/api-blueprint/issues/288
+[289]: https://github.com/apiaryio/api-blueprint/issues/289
+[290]: https://github.com/apiaryio/api-blueprint/issues/290
+[291]: https://github.com/apiaryio/api-blueprint/issues/291
 
 ## Search
 Use the following links to quickly access:
