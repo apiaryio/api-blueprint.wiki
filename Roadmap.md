@@ -22,8 +22,8 @@ Prioritized list of core features to be developed:
 
 1. [Response based on parameter values][58]
 1. [Affording Actions][288]
-1. [Authentication][11]
 1. [MSON Parameters and Headers][286]
+1. [Authentication][11]
 1. [Multiple files – modularity][8]
 1. [External Assets][20]
 1. [State machine description][290]
