@@ -2,9 +2,9 @@
 
 **NOTE: This article is outdated, proceed with care.**
 
-It is best to consume the API Blueprint AST directly either via a **[binding](https://github.com/apiaryio/snowcrash#bindings) interface** or the [**native parser interface**](https://github.com/apiaryio/snowcrash/blob/master/src/Blueprint.h).
+It is best to consume the API Blueprint AST directly either via a **[binding](https://github.com/apiaryio/drafter#bindings) interface** or the [**native parser interface**](https://github.com/apiaryio/snowcrash/blob/master/src/Blueprint.h).
 
-Alternatively, you can use the parser [command line tool](https://github.com/apiaryio/snowcrash#snow-crash-command-line-tool) and then process its output [AST media type](https://github.com/apiaryio/snowcrash/wiki/API-Blueprint-AST-Media-Types).
+Alternatively, you can use the parser [command line tool](https://github.com/apiaryio/drafter#command-line-tool) and then process its output [AST media type](https://github.com/apiaryio/api-blueprint-ast).
 
 ## Using a parser binding (Node.js)
 
@@ -26,7 +26,7 @@ Alternatively, you can use the parser [command line tool](https://github.com/api
             Hello World!
     ''';
 
-    protagonist.parse(blueprint, function(err, result) {
+    protagonist.parse(blueprint, function(error, result) {
 
         ...
     });
@@ -34,19 +34,19 @@ Alternatively, you can use the parser [command line tool](https://github.com/api
 
 ## Using the command line tool
 
-1. Get Snow Crash command line tool
+1. Get Drafter command line tool
 
     ```sh
     $ brew install --HEAD \
-        https://raw.github.com/apiaryio/snowcrash/master/tools/homebrew/snowcrash.rb
+        https://raw.github.com/apiaryio/drafter/master/tools/homebrew/drafter.rb
     ```
 
-    Build notes for [Linux](https://github.com/apiaryio/snowcrash#snow-crash-command-line-tool) and [Windows](https://github.com/apiaryio/snowcrash/wiki/Building-on-Windows).
+    Build notes for [Linux](https://github.com/apiaryio/drafter#drafter-command-line-tool) and [Windows](https://github.com/apiaryio/drafter/wiki/Building-on-Windows).
 
 2. Parse API Blueprint into its AST media type
 
     ```sh
-    $ cat << 'EOF' | snowcrash --format json
+    $ cat << 'EOF' | drafter --type ast --format json
     # GET /message
     + Response 200 (text/plain)
     
@@ -63,30 +63,37 @@ Alternatively, you can use the parser [command line tool](https://github.com/api
 
 ## Using the native parser interface (C/C++)
 
-1. Build Snow Crash
+1. Build Drafter
 
     ```sh
     $ ./configure
     $ make
     ```
 
-    See full [build instructions](https://github.com/apiaryio/snowcrash#build)
+    See full [build instructions](https://github.com/apiaryio/drafter#build)
 
 2. Parse your API Blueprint into its AST
 
     ```c++
-    #include "snowcrash.h"
+    #include "drafter.h"         // Blueprint Parser
+    #include "SerializeResult.h" // Result Wrapper for serialization
+    #include "sosJSON.h"         // Serializer
 
-    snowcrash::SourceData blueprint = R"(
-    # GET /message
-    + Response 200 (text/plain)
+     mdp::ByteBuffer blueprint = R"(
+    # My API
+    ## GET /message
+     + Response 200 (text/plain)
 
             Hello World!
     )";
-    snowcrash::Result result;
-    snowcrash::Blueprint ast;
-    
-    snowcrash::parse(blueprint, 0, result, ast);
-    
-    ...
+
+    // Blueprint parsing
+     snowcrash::ParseResult<snowcrash::Blueprint> ast;
+     drafter::ParseBlueprint(blueprint, 0, ast);
+
+     std::cout << "API Name: " << ast.node.name << std::endl;
+
+    // Serialization to JSON format
+     sos::SerializeJSON serializer;
+     serializer.process(drafter::WrapResult(ast.node, drafter::WrapperOptions(drafter::RefractASTType)), std::cout);
     ``` 
