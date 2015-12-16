@@ -1,10 +1,8 @@
 # Developing tools for API Blueprint
 
-**NOTE: This article is outdated, proceed with care.**
+It is best to consume the API Blueprint directly either via a **[binding](https://github.com/apiaryio/drafter#bindings) interface**, the [**native parser interface**](https://github.com/apiaryio/snowcrash/blob/master/src/Blueprint.h) or the [API Blueprint parsing service](http://docs.apiblueprintapi.apiary.io/).
 
-It is best to consume the API Blueprint AST directly either via a **[binding](https://github.com/apiaryio/drafter#bindings) interface** or the [**native parser interface**](https://github.com/apiaryio/snowcrash/blob/master/src/Blueprint.h).
-
-Alternatively, you can use the parser [command line tool](https://github.com/apiaryio/drafter#command-line-tool) and then process its output [AST media type](https://github.com/apiaryio/api-blueprint-ast).
+Alternatively, you can use the parser [command line tool](https://github.com/apiaryio/drafter#command-line-tool) and then process its output [Refract API Description](https://github.com/refractproject/refract-spec/blob/master/namespaces/api-description-namespace.md).
 
 ## Using a parser binding (Node.js)
 
