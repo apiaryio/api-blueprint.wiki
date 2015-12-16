@@ -43,21 +43,21 @@ Alternatively, you can use the parser [command line tool](https://github.com/api
 
     Build notes for [Linux](https://github.com/apiaryio/drafter#drafter-command-line-tool) and [Windows](https://github.com/apiaryio/drafter/wiki/Building-on-Windows).
 
-2. Parse API Blueprint into its AST media type
+2. Parse API Blueprint into the Refract API Description namespace:
 
     ```sh
-    $ cat << 'EOF' | drafter --type ast --format json
+    $ cat << 'EOF' | drafter --format json
     # GET /message
     + Response 200 (text/plain)
     
             Hello World!
     EOF
     {
-      "_version": "1.0",
-      "metadata": {},
-      "name": "",
-      "description": "",
-     
+      "element": "parseResult",
+      "content": [
+        {
+          "element": "category",
+
      ...
     ```
 
