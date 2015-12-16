@@ -97,3 +97,16 @@ Alternatively, you can use the parser [command line tool](https://github.com/api
      sos::SerializeJSON serializer;
      serializer.process(drafter::WrapResult(ast.node, drafter::WrapperOptions(drafter::RefractASTType)), std::cout);
     ``` 
+
+## Using the API Blueprint parsing service
+
+```shell
+$ curl -X POST '
+    --header "Content-Type: text/vnd.apiblueprint" \
+    --header "Accept: application/vnd.refract.parse-result+json" \
+    --data-binary "# My API Blueprint" \
+    https://api.apiblueprint.org/parser
+{"element":"parseResult","content":[{"element":"category","meta":{"classes":["api"],"title":"My API Blueprint"},"content":[]}]}
+```
+
+Full API documentation for the API Blueprint parsing service can be found at [Apiary](http://docs.apiblueprintapi.apiary.io/).
