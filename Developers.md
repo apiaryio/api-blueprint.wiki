@@ -1,36 +1,46 @@
 # Developing tools for API Blueprint
 
-It is best to consume the API Blueprint directly either via a **[binding](https://github.com/apiaryio/drafter#bindings) interface**, the [**native parser interface**](https://github.com/apiaryio/snowcrash/blob/master/src/Blueprint.h) or the [API Blueprint parsing service](http://docs.apiblueprintapi.apiary.io/).
+API Blueprint can be consumed via an API Blueprint parser which outputs an [API Description](https://github.com/refractproject/refract-spec/blob/master/namespaces/api-description-namespace.md) which can be processed.
 
-Alternatively, you can use the parser [command line tool](https://github.com/apiaryio/drafter#command-line-tool) and then process its output [Refract API Description](https://github.com/refractproject/refract-spec/blob/master/namespaces/api-description-namespace.md).
+- [Command line tool](#using-the-command-line-tool)
+- [Parsing service](#using-the-api-blueprint-parsing-service)
+- [Node.js binding](#using-a-parser-binding-nodejs)
+- [JavaScript parser](#using-drafterjs-pure-javascript-parser)
+- [Native Parser](#using-the-native-parser-interface-cc)
 
-## Using a parser binding (Node.js)
+Regardless of the parsing method, the parsing output is [Refract](https://github.com/refractproject/refract-spec).
 
-1. Install binding for your language (e.g. [Protagonist](https://github.com/apiaryio/protagonist) for Node.js)
+## Refract API Description
 
-    ```sh
-    $ npm install protagonist
-    ```
+The [Refract API Description namespace](https://github.com/refractproject/refract-spec/blob/master/namespaces/api-description-namespace.md) is the recommended format to parse API Blueprint into, it supersedes the now deprecated API Blueprint AST. Refract is a versatile format for recursive structures. Its constructed of many element types which act as building blocks for building data structures and descriptions. Refract has namespaces which build upon the core Refract elements and adds elements for other descriptions such as API Description.
 
-2. Parse your API Blueprint into its AST
+For example, an HTTP Response can be expressed in Refract using the following:
 
-    ```javascript
-    var protagonist = require('protagonist');
+```json
+{
+  "element": "httpResponse",
+  "attributes": {
+    "statusCode": 200
+  },
+  "content": [
+    {
+      "element": "asset",
+      "attributes": {
+        "contentType": "text/plain"
+      },
+      "content": "Hello World"
+    }
+  ]
+}
+```
 
-    var blueprint = '''
-    # GET /message
-    + Response 200 (text/plain)
+Every Refract element may have 4 attributes, the element name, Refract specific metadata, attributes specified by the element type, and a content value holding the content for the specific element.
 
-            Hello World!
-    ''';
+**NOTE**: *There are various tools for consuming Refract in JavaScript such as [Fury](https://github.com/apiaryio/fury.js) and [minim](https://github.com/refractproject/minim).*
 
-    protagonist.parse(blueprint, function(error, result) {
+## Parsing API Blueprint
 
-        ...
-    });
-    ```
-
-## Using the command line tool
+### Using the command line tool
 
 1. Get Drafter command line tool
 
@@ -59,7 +69,82 @@ Alternatively, you can use the parser [command line tool](https://github.com/api
      ...
     ```
 
-## Using the native parser interface (C/C++)
+### Using the API Blueprint parsing service
+
+You can use the API Blueprint parsing service, full API documentation for the service can be found on [Apiary](http://docs.apiblueprintapi.apiary.io/).
+
+```shell
+$ curl -X POST
+    --header "Content-Type: text/vnd.apiblueprint" \
+    --header "Accept: application/vnd.refract.parse-result+json" \
+    --data-binary "# My API Blueprint" \
+    https://api.apiblueprint.org/parser
+{"element":"parseResult","content":[{"element":"category","meta":{"classes":["api"],"title":"My API Blueprint"},"content":[]}]}
+```
+
+### Using a parser binding (Node.js)
+
+1. Install binding for your language (e.g. [Protagonist](https://github.com/apiaryio/protagonist) for Node.js)
+
+    ```sh
+    $ npm install protagonist
+    ```
+
+2. Parse your API Blueprint into Refract
+
+    ```javascript
+    var protagonist = require('protagonist');
+
+    var blueprint = '''
+    # GET /message
+    + Response 200 (text/plain)
+
+            Hello World!
+    ''';
+
+    protagonist.parse(blueprint, function(error, result) {
+        ...
+    });
+    ```
+
+### Using drafter.js (Pure JavaScript parser)
+
+[`drafter.js`](https://github.com/apiaryio/drafter#drafterjs) is a pure JavaScript version of the `drafter` library. It exposes a single `parse` function which takes an API Blueprint stirng and options and returns the Refract Parse Result.
+
+1. Install drafter.js
+
+    Via NPM:
+
+    ```sh
+    $ npm install drafter.js
+    ```
+    
+    You may also download drafter.js from the [releases page](https://github.com/apiaryio/drafter/releases) and reference it in HTML.
+    
+    ```html
+    <script src="./drafter.js"></script>
+    <script src="./drafter.js.mem"></script>
+    ```
+
+2. Parse your API Blueprint into Refract
+
+    ```javascript
+    var blueprint = '''
+    # GET /message
+    + Response 200 (text/plain)
+
+            Hello World!
+    ''';
+
+    try {
+      var res = drafter.parse(blueprint, {exportSourcemap: true});
+      console.log(res);
+    } catch (err) {
+      console.log(err);
+    }
+    ```
+
+### Using the native parser interface (C/C++)
 
 1. Build Drafter
 
@@ -94,17 +179,4 @@ Alternatively, you can use the parser [command line tool](https://github.com/api
     // Serialization to JSON format
      sos::SerializeJSON serializer;
      serializer.process(drafter::WrapResult(ast.node, drafter::WrapperOptions(drafter::RefractASTType)), std::cout);
-    ``` 
-
-## Using the API Blueprint parsing service
-
-```shell
-$ curl -X POST '
-    --header "Content-Type: text/vnd.apiblueprint" \
-    --header "Accept: application/vnd.refract.parse-result+json" \
-    --data-binary "# My API Blueprint" \
-    https://api.apiblueprint.org/parser
-{"element":"parseResult","content":[{"element":"category","meta":{"classes":["api"],"title":"My API Blueprint"},"content":[]}]}
-```
-
-Full API documentation for the API Blueprint parsing service can be found at [Apiary](http://docs.apiblueprintapi.apiary.io/).
+    ```
